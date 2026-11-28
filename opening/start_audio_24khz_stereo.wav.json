@@ -1,0 +1,6 @@
+{
+  "version": "startaudio-24khz-stereo-pcm-v1",
+  "source_sha256": "299c2139fb8ed6a56d68209c5d0013b7e8f32b1cae2e04f39c70017220cc2764",
+  "sample_rate": 24000,
+  "channels": 2
+}

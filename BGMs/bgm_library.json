@@ -1,0 +1,625 @@
+{
+  "schema_version": 1,
+  "catalog_id": "recap_bgm_promptbank_v1",
+  "selection_policy": {
+    "runtime_uses_enabled_candidates": true,
+    "never_infer_rights_clearance": true,
+    "empty_or_low_confidence_context_may_select_none": true,
+    "prefer_continuity_over_forced_track_changes": true,
+    "source_prompt_file": "BGM_PROMPTS.md"
+  },
+  "tracks": [
+    {
+      "id": "bgm1",
+      "file": "bgm1.mp3",
+      "runtime_enabled": true,
+      "metadata_status": "prompt_inferred_audition_pending",
+      "generation": {
+        "provider": "Google Gemini (user-reported workflow; surface unconfirmed)",
+        "model_id": null,
+        "prompt_id": 1,
+        "prompt_title": "Neutral investigative / exposition bed",
+        "prompt_version": 1,
+        "prompt_text": "Instrumental only, no vocals, lyrics, humming, or spoken words. Create an original 2:30 (150-second) loop-friendly cinematic documentary underscore at 82 BPM in a restrained D-Dorian color. It must sit beneath continuous Burmese narration: muted felt-piano ostinato, warm low strings, a soft analog pad, and a very light brushed pulse. Keep the arrangement spacious and the midrange uncluttered; no lead melody competing with speech, no sharp attacks, no cymbal crashes, no dramatic stingers, and no sudden loudness jumps. Keep perceived level steady and build only by adding or removing quiet layers. [00:00–00:20] Begin with a soft pad and two-note piano motif, intensity 1/10. [00:20–00:55] Add a subtle low pulse, intensity 2/10. [00:55–01:20] Add gentle cello movement without raising the master level, intensity 3/10. [01:20–01:45] Reach a calm, focused peak with slightly fuller strings, intensity 4/10. [01:45–02:15] Remove layers gradually, intensity 2/10. [02:15–02:30] Return to the opening piano, pad, and harmonic state, intensity 1/10, with no final hit so the track can be crossfaded into a loop.",
+        "prompt_sha256": "a7a48f32ca4de17ca34987950bfde09ca1b022bf3790397e4c9ec25abeccf5c1",
+        "generated_at_utc": null,
+        "request_id": null,
+        "synthid_status": "unknown"
+      },
+      "music": {
+        "family": "neutral_investigative",
+        "genre_tags": [
+          "cinematic",
+          "documentary",
+          "investigative",
+          "neutral"
+        ],
+        "mood_tags": [
+          "neutral",
+          "focused",
+          "calm"
+        ],
+        "intensity_min_10": 1,
+        "intensity_max_10": 4,
+        "tempo_bpm": 82,
+        "key": "D Dorian",
+        "instrument_tags": [
+          "felt piano",
+          "warm low strings",
+          "soft analog pad",
+          "light brushed pulse"
+        ],
+        "vocals": false,
+        "narration_safe_prompted": true,
+        "loop_status": "untested",
+        "transition_crossfade_ms": 1200,
+        "mix_target_lufs": -26.0
+      },
+      "audio": {
+        "duration_seconds": 149.185,
+        "sample_rate_hz": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "codec": "mp3",
+        "bit_rate_bps": 192328,
+        "integrated_lufs": -12.2,
+        "loudness_range_lu": 8.8,
+        "true_peak_dbtp": 0.0,
+        "measurement": "FFmpeg ebur128=peak=true; local measurement 2026-10-25"
+      },
+      "sha256": "3e8e2e62bf7563f000573c4a113fef3058d582561cf877c59a5fa2361c38f2ea",
+      "rights_review": {
+        "status": "pending",
+        "terms_checked_at": null,
+        "commercial_use_verified": false,
+        "attribution_required": null,
+        "attribution_text": null,
+        "content_id_status": "unknown",
+        "territory_or_expiry_limits": null,
+        "evidence_path": null
+      },
+      "editorial_review": {
+        "approved": false,
+        "speech_masking_score_5": null,
+        "loop_seam_score_5": null,
+        "review_notes": "Generated candidate; listen-check narrative fit, speech masking, loop seams, and commercial-use terms."
+      }
+    },
+    {
+      "id": "bgm2",
+      "file": "bgm2.mp3",
+      "runtime_enabled": true,
+      "metadata_status": "prompt_inferred_audition_pending",
+      "generation": {
+        "provider": "Google Gemini (user-reported workflow; surface unconfirmed)",
+        "model_id": null,
+        "prompt_id": 2,
+        "prompt_title": "Mystery / investigation / quiet suspense",
+        "prompt_version": 1,
+        "prompt_text": "Instrumental only, no vocals, lyrics, humming, or spoken words. Create an original 2:30 (150-second) loop-friendly psychological mystery underscore at 76 BPM in D minor. Use a restrained low piano pattern, soft bowed cello, a rounded sub pulse, and a faint granular texture. Make it curious and quietly uneasy rather than frightening. Keep the rhythm steady, the mix sparse under Burmese narration, and the speech-presence range uncluttered. No clock ticks, no heartbeat effects, no horror stingers, no risers, no impacts, and no sudden volume swells. [00:00–00:20] Establish a soft low-piano motif and distant pad, intensity 2/10. [00:20–00:55] Add a quiet pulse and sparse cello notes, intensity 3/10. [00:55–01:20] Introduce a second, slightly tense harmony, intensity 4/10. [01:20–01:45] Reach a controlled suspense peak through texture, not louder drums, intensity 5/10. [01:45–02:15] Thin back to the original pulse, intensity 3/10. [02:15–02:30] Return to the opening motif and tonal state, intensity 2/10, avoiding a closing cadence so a loop crossfade is natural.",
+        "prompt_sha256": "4b9bab98e67cca096d6ccb13c0abfb6d93b515f11605a9355324093c6f3f25b1",
+        "generated_at_utc": null,
+        "request_id": null,
+        "synthid_status": "unknown"
+      },
+      "music": {
+        "family": "mystery_investigation",
+        "genre_tags": [
+          "mystery",
+          "investigation",
+          "curious",
+          "uneasy"
+        ],
+        "mood_tags": [
+          "curious",
+          "uneasy",
+          "suspenseful"
+        ],
+        "intensity_min_10": 2,
+        "intensity_max_10": 5,
+        "tempo_bpm": 76,
+        "key": "D minor",
+        "instrument_tags": [
+          "low piano",
+          "bowed cello",
+          "rounded sub pulse",
+          "faint granular texture"
+        ],
+        "vocals": false,
+        "narration_safe_prompted": true,
+        "loop_status": "untested",
+        "transition_crossfade_ms": 1200,
+        "mix_target_lufs": -26.0
+      },
+      "audio": {
+        "duration_seconds": 150.126,
+        "sample_rate_hz": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "codec": "mp3",
+        "bit_rate_bps": 192326,
+        "integrated_lufs": -12.4,
+        "loudness_range_lu": 7.4,
+        "true_peak_dbtp": 0.0,
+        "measurement": "FFmpeg ebur128=peak=true; local measurement 2026-10-25"
+      },
+      "sha256": "c1a89c243c52b84625c152a956c695a8da795889a5e9e90705535e34cf35287e",
+      "rights_review": {
+        "status": "pending",
+        "terms_checked_at": null,
+        "commercial_use_verified": false,
+        "attribution_required": null,
+        "attribution_text": null,
+        "content_id_status": "unknown",
+        "territory_or_expiry_limits": null,
+        "evidence_path": null
+      },
+      "editorial_review": {
+        "approved": false,
+        "speech_masking_score_5": null,
+        "loop_seam_score_5": null,
+        "review_notes": "Generated candidate; listen-check narrative fit, speech masking, loop seams, and commercial-use terms."
+      }
+    },
+    {
+      "id": "bgm3",
+      "file": "bgm3.mp3",
+      "runtime_enabled": true,
+      "metadata_status": "prompt_inferred_audition_pending",
+      "generation": {
+        "provider": "Google Gemini (user-reported workflow; surface unconfirmed)",
+        "model_id": null,
+        "prompt_id": 3,
+        "prompt_title": "Psychological dread / dark thriller",
+        "prompt_version": 1,
+        "prompt_text": "Instrumental only, no vocals, lyrics, humming, or spoken words. Create an original 2:30 (150-second) loop-friendly dark psychological-thriller bed at 68 BPM in C-sharp minor. Use a low, soft bowed-string drone, a muted piano note pattern, quiet reversed-like airy textures, and a very restrained low pulse. It should suggest uncertainty and danger without horror clichés. Keep the perceived level even and the texture low-density beneath Burmese narration. No screams, metallic shrieks, booms, impacts, jump-scare stingers, dissonant blasts, or sudden loud changes. [00:00–00:20] Start with an almost still low drone and one distant piano tone, intensity 1/10. [00:20–00:55] Add a slow muted pulse, intensity 2/10. [00:55–01:20] Introduce a faint upper-string tension tone, intensity 3/10. [01:20–01:45] Deepen the atmosphere slightly without a volume jump, intensity 4/10. [01:45–02:15] Remove the upper tension and return toward the sparse drone, intensity 2/10. [02:15–02:30] Match the opening drone and tonal color, intensity 1/10, with no ending accent so the bed can loop.",
+        "prompt_sha256": "e9202ece4b5de7a623f0102ca3fd7fcabf1d3d7263fb6ffd642a693a7bc1cab2",
+        "generated_at_utc": null,
+        "request_id": null,
+        "synthid_status": "unknown"
+      },
+      "music": {
+        "family": "psychological_dread",
+        "genre_tags": [
+          "dark",
+          "psychological",
+          "dread",
+          "thriller"
+        ],
+        "mood_tags": [
+          "dark",
+          "uncertain",
+          "tense"
+        ],
+        "intensity_min_10": 1,
+        "intensity_max_10": 4,
+        "tempo_bpm": 68,
+        "key": "C-sharp minor",
+        "instrument_tags": [
+          "low bowed-string drone",
+          "muted piano",
+          "airy texture",
+          "restrained low pulse"
+        ],
+        "vocals": false,
+        "narration_safe_prompted": true,
+        "loop_status": "untested",
+        "transition_crossfade_ms": 1200,
+        "mix_target_lufs": -26.0
+      },
+      "audio": {
+        "duration_seconds": 146.155,
+        "sample_rate_hz": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "codec": "mp3",
+        "bit_rate_bps": 192335,
+        "integrated_lufs": -13.3,
+        "loudness_range_lu": 5.2,
+        "true_peak_dbtp": -0.1,
+        "measurement": "FFmpeg ebur128=peak=true; local measurement 2026-10-25"
+      },
+      "sha256": "9fccdd55f21d04244ac64a678269b33cc0dc26bfb1b9cc0a0144feab439fc1fb",
+      "rights_review": {
+        "status": "pending",
+        "terms_checked_at": null,
+        "commercial_use_verified": false,
+        "attribution_required": null,
+        "attribution_text": null,
+        "content_id_status": "unknown",
+        "territory_or_expiry_limits": null,
+        "evidence_path": null
+      },
+      "editorial_review": {
+        "approved": false,
+        "speech_masking_score_5": null,
+        "loop_seam_score_5": null,
+        "review_notes": "Generated candidate; listen-check narrative fit, speech masking, loop seams, and commercial-use terms."
+      }
+    },
+    {
+      "id": "bgm4",
+      "file": "bgm4.mp3",
+      "runtime_enabled": true,
+      "metadata_status": "prompt_inferred_audition_pending",
+      "generation": {
+        "provider": "Google Gemini (user-reported workflow; surface unconfirmed)",
+        "model_id": null,
+        "prompt_id": 4,
+        "prompt_title": "Action / pursuit / immediate danger",
+        "prompt_version": 1,
+        "prompt_text": "Instrumental only, no vocals, lyrics, humming, or spoken words. Create an original 2:30 (150-second) loop-friendly action-thriller underscore at 110 BPM in E minor, with a controlled 4/4 pulse. Use tight muted low toms, pulsing low strings, restrained synth bass, and short rhythmic ostinatos. It should feel urgent and propulsive, but remain background music under Burmese narration: avoid busy lead lines and keep the speech-presence range clear. No huge trailer drums, cymbal crashes, brass stabs, impacts, risers, or explosive drops. Keep perceived loudness steady; increase intensity through rhythm and layer density rather than a master-volume swell. [00:00–00:20] Begin with a restrained pulse and low ostinato, intensity 4/10. [00:20–00:55] Add muted tom accents and a second rhythmic layer, intensity 5/10. [00:55–01:20] Increase motion with tighter strings, intensity 6/10. [01:20–01:45] Reach a focused peak at intensity 7/10 without overpowering speech. [01:45–02:15] Remove the extra layer and return to intensity 5/10. [02:15–02:30] Match the opening pulse and bass pattern, intensity 4/10, no final hit, loop-friendly ending.",
+        "prompt_sha256": "8166c131e0dd22d8f75722b5b4140aa8caab623a325d6aa66b1b0ac4058e63c7",
+        "generated_at_utc": null,
+        "request_id": null,
+        "synthid_status": "unknown"
+      },
+      "music": {
+        "family": "action_pursuit",
+        "genre_tags": [
+          "action",
+          "pursuit",
+          "peril",
+          "cinematic"
+        ],
+        "mood_tags": [
+          "urgent",
+          "propulsive",
+          "peril"
+        ],
+        "intensity_min_10": 4,
+        "intensity_max_10": 7,
+        "tempo_bpm": 110,
+        "key": "E minor",
+        "instrument_tags": [
+          "muted low toms",
+          "pulsing strings",
+          "restrained synth bass",
+          "rhythmic ostinatos"
+        ],
+        "vocals": false,
+        "narration_safe_prompted": true,
+        "loop_status": "untested",
+        "transition_crossfade_ms": 1200,
+        "mix_target_lufs": -26.0
+      },
+      "audio": {
+        "duration_seconds": 149.995,
+        "sample_rate_hz": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "codec": "mp3",
+        "bit_rate_bps": 192326,
+        "integrated_lufs": -13.5,
+        "loudness_range_lu": 8.0,
+        "true_peak_dbtp": 0.7,
+        "measurement": "FFmpeg ebur128=peak=true; local measurement 2026-10-25"
+      },
+      "sha256": "3b2a94daee3f6cb698e72937a89265cef420e6afb7ee4d8df087e87050543136",
+      "rights_review": {
+        "status": "pending",
+        "terms_checked_at": null,
+        "commercial_use_verified": false,
+        "attribution_required": null,
+        "attribution_text": null,
+        "content_id_status": "unknown",
+        "territory_or_expiry_limits": null,
+        "evidence_path": null
+      },
+      "editorial_review": {
+        "approved": false,
+        "speech_masking_score_5": null,
+        "loop_seam_score_5": null,
+        "review_notes": "Generated candidate; listen-check narrative fit, speech masking, loop seams, and commercial-use terms."
+      }
+    },
+    {
+      "id": "bgm5",
+      "file": "bgm5.mp3",
+      "runtime_enabled": true,
+      "metadata_status": "prompt_inferred_audition_pending",
+      "generation": {
+        "provider": "Google Gemini (user-reported workflow; surface unconfirmed)",
+        "model_id": null,
+        "prompt_id": 5,
+        "prompt_title": "Emotional drama / loss / revelation",
+        "prompt_version": 1,
+        "prompt_text": "Instrumental only, no vocals, lyrics, humming, or spoken words. Create an original 2:30 (150-second) loop-friendly emotional drama underscore at 72 BPM in A minor. Use intimate felt piano, warm cello, a thin sustained string pad, and occasional soft guitar harmonics. The feeling is sincere, reflective, and humane, not sentimental or melodramatic. Leave generous space for Burmese narration; no lead melody that competes with speech, no percussion hits, no huge orchestral swell, and no sudden loudness change. [00:00–00:20] Start with a quiet piano figure, intensity 1/10. [00:20–00:55] Let a soft cello note enter beneath the piano, intensity 2/10. [00:55–01:20] Add restrained strings and a little harmonic warmth, intensity 3/10. [01:20–01:45] Reach a moving but controlled emotional lift, intensity 5/10 through added layers rather than volume. [01:45–02:15] Resolve gently and remove the cello, intensity 2/10. [02:15–02:30] Return to the opening piano voicing and sparse texture, intensity 1/10, without a final cadence so the music can loop.",
+        "prompt_sha256": "5f9c4534915cb2884e2509e788de619340a48781107313e224944227a71689ed",
+        "generated_at_utc": null,
+        "request_id": null,
+        "synthid_status": "unknown"
+      },
+      "music": {
+        "family": "emotional_drama",
+        "genre_tags": [
+          "drama",
+          "reflective",
+          "loss",
+          "revelation"
+        ],
+        "mood_tags": [
+          "reflective",
+          "tender",
+          "loss",
+          "revelation"
+        ],
+        "intensity_min_10": 1,
+        "intensity_max_10": 5,
+        "tempo_bpm": 72,
+        "key": "A minor",
+        "instrument_tags": [
+          "felt piano",
+          "warm cello",
+          "sustained strings",
+          "soft guitar harmonics"
+        ],
+        "vocals": false,
+        "narration_safe_prompted": true,
+        "loop_status": "untested",
+        "transition_crossfade_ms": 1200,
+        "mix_target_lufs": -26.0
+      },
+      "audio": {
+        "duration_seconds": 148.898,
+        "sample_rate_hz": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "codec": "mp3",
+        "bit_rate_bps": 192329,
+        "integrated_lufs": -11.9,
+        "loudness_range_lu": 11.9,
+        "true_peak_dbtp": 0.1,
+        "measurement": "FFmpeg ebur128=peak=true; local measurement 2026-10-25"
+      },
+      "sha256": "9988f556d796d749bd4cda3e861554128bb4f93d3f2e4b4c5857a89ba1ca47ad",
+      "rights_review": {
+        "status": "pending",
+        "terms_checked_at": null,
+        "commercial_use_verified": false,
+        "attribution_required": null,
+        "attribution_text": null,
+        "content_id_status": "unknown",
+        "territory_or_expiry_limits": null,
+        "evidence_path": null
+      },
+      "editorial_review": {
+        "approved": false,
+        "speech_masking_score_5": null,
+        "loop_seam_score_5": null,
+        "review_notes": "Generated candidate; listen-check narrative fit, speech masking, loop seams, and commercial-use terms."
+      }
+    },
+    {
+      "id": "bgm6",
+      "file": "bgm6.mp3",
+      "runtime_enabled": true,
+      "metadata_status": "prompt_inferred_audition_pending",
+      "generation": {
+        "provider": "Google Gemini (user-reported workflow; surface unconfirmed)",
+        "model_id": null,
+        "prompt_id": 6,
+        "prompt_title": "Hope / romance / resilience",
+        "prompt_version": 1,
+        "prompt_text": "Instrumental only, no vocals, lyrics, humming, or spoken words. Create an original 2:30 (150-second) loop-friendly hopeful cinematic underscore at 88 BPM in G major. Use warm acoustic guitar, soft felt piano, gentle legato strings, and very light brushed percussion. Make it tender and quietly optimistic, suitable for a reunion, recovery, or romantic resolution. Keep it understated beneath Burmese narration with a clear speech-presence range; no pop-song hook, no vocal-like synth, no heavy drums, no sugary bell sounds, and no sudden volume lift. [00:00–00:20] Begin with soft guitar and piano, intensity 2/10. [00:20–00:55] Add a light brushed pulse and warm sustained strings, intensity 3/10. [00:55–01:20] Introduce a gentle upward-moving harmony, intensity 4/10. [01:20–01:45] Reach a modest hopeful lift, intensity 5/10 without a large dynamic swell. [01:45–02:15] Return to the simpler guitar-piano arrangement, intensity 3/10. [02:15–02:30] Match the opening harmony and instrumentation, intensity 2/10, no final accent, loop-friendly.",
+        "prompt_sha256": "edfc6061868e5c61b6958e449e8dd664d7d4cbab0fa3423345241ef7c2e5bd74",
+        "generated_at_utc": null,
+        "request_id": null,
+        "synthid_status": "unknown"
+      },
+      "music": {
+        "family": "hope_romance",
+        "genre_tags": [
+          "hopeful",
+          "romantic",
+          "resilience",
+          "warm"
+        ],
+        "mood_tags": [
+          "hopeful",
+          "warm",
+          "romantic",
+          "resilient"
+        ],
+        "intensity_min_10": 2,
+        "intensity_max_10": 5,
+        "tempo_bpm": 88,
+        "key": "G major",
+        "instrument_tags": [
+          "acoustic guitar",
+          "felt piano",
+          "legato strings",
+          "light brushed percussion"
+        ],
+        "vocals": false,
+        "narration_safe_prompted": true,
+        "loop_status": "untested",
+        "transition_crossfade_ms": 1200,
+        "mix_target_lufs": -26.0
+      },
+      "audio": {
+        "duration_seconds": 146.73,
+        "sample_rate_hz": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "codec": "mp3",
+        "bit_rate_bps": 192334,
+        "integrated_lufs": -12.1,
+        "loudness_range_lu": 6.0,
+        "true_peak_dbtp": 0.2,
+        "measurement": "FFmpeg ebur128=peak=true; local measurement 2026-10-25"
+      },
+      "sha256": "c421c9d8855415cd6b8603c8353d1fb68ad4784466fcb9a7d7ebe15dcee8ac46",
+      "rights_review": {
+        "status": "pending",
+        "terms_checked_at": null,
+        "commercial_use_verified": false,
+        "attribution_required": null,
+        "attribution_text": null,
+        "content_id_status": "unknown",
+        "territory_or_expiry_limits": null,
+        "evidence_path": null
+      },
+      "editorial_review": {
+        "approved": false,
+        "speech_masking_score_5": null,
+        "loop_seam_score_5": null,
+        "review_notes": "Generated candidate; listen-check narrative fit, speech masking, loop seams, and commercial-use terms."
+      }
+    },
+    {
+      "id": "bgm7",
+      "file": "bgm7.mp3",
+      "runtime_enabled": true,
+      "metadata_status": "prompt_inferred_audition_pending",
+      "generation": {
+        "provider": "Google Gemini (user-reported workflow; surface unconfirmed)",
+        "model_id": null,
+        "prompt_id": 7,
+        "prompt_title": "Wonder / adventure / science-fiction or fantasy",
+        "prompt_version": 1,
+        "prompt_text": "Instrumental only, no vocals, lyrics, humming, or spoken words. Create an original 2:30 (150-second) loop-friendly wonder-and-adventure underscore at 92 BPM in B Dorian. Use airy analog synth pads, a soft plucked-string arpeggio, low warm strings, subtle frame-drum-like percussion, and a few glassy tones kept quiet. Make it curious and expansive rather than a loud trailer cue. Keep the arrangement spacious and speech-friendly under Burmese narration; no vocal choir, no sharp high-frequency lead, no massive impacts, and no sudden volume jumps. [00:00–00:20] Open with a soft pad and a simple plucked motif, intensity 2/10. [00:20–00:55] Add a gentle pulse and low-string support, intensity 3/10. [00:55–01:20] Introduce a subtle new harmonic color, intensity 4/10. [01:20–01:45] Reach a broad, luminous peak by adding layers, intensity 6/10, not by raising the master level. [01:45–02:15] Remove the extra layers and return to curiosity, intensity 3/10. [02:15–02:30] Restore the opening pad and motif at intensity 2/10, leaving a loop-compatible ending with no final hit.",
+        "prompt_sha256": "c8276470d76a4d5e044900afd85b657617b95aab03fa79cff75e9ee6c9f98cce",
+        "generated_at_utc": null,
+        "request_id": null,
+        "synthid_status": "unknown"
+      },
+      "music": {
+        "family": "wonder_adventure",
+        "genre_tags": [
+          "wonder",
+          "adventure",
+          "science-fiction",
+          "fantasy"
+        ],
+        "mood_tags": [
+          "wonder",
+          "curious",
+          "expansive",
+          "adventure"
+        ],
+        "intensity_min_10": 2,
+        "intensity_max_10": 6,
+        "tempo_bpm": 92,
+        "key": "B Dorian",
+        "instrument_tags": [
+          "analog synth pads",
+          "plucked-string arpeggio",
+          "low warm strings",
+          "subtle frame-drum texture"
+        ],
+        "vocals": false,
+        "narration_safe_prompted": true,
+        "loop_status": "untested",
+        "transition_crossfade_ms": 1200,
+        "mix_target_lufs": -26.0
+      },
+      "audio": {
+        "duration_seconds": 147.592,
+        "sample_rate_hz": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "codec": "mp3",
+        "bit_rate_bps": 192332,
+        "integrated_lufs": -12.0,
+        "loudness_range_lu": 7.4,
+        "true_peak_dbtp": 0.3,
+        "measurement": "FFmpeg ebur128=peak=true; local measurement 2026-10-25"
+      },
+      "sha256": "161df4ec7dc1325e48ef49acf5c28d33a5e45250f0f2f18a2d54dd4c0fd7c28e",
+      "rights_review": {
+        "status": "pending",
+        "terms_checked_at": null,
+        "commercial_use_verified": false,
+        "attribution_required": null,
+        "attribution_text": null,
+        "content_id_status": "unknown",
+        "territory_or_expiry_limits": null,
+        "evidence_path": null
+      },
+      "editorial_review": {
+        "approved": false,
+        "speech_masking_score_5": null,
+        "loop_seam_score_5": null,
+        "review_notes": "Generated candidate; listen-check narrative fit, speech masking, loop seams, and commercial-use terms."
+      }
+    },
+    {
+      "id": "bgm8",
+      "file": "bgm8.mp3",
+      "runtime_enabled": true,
+      "metadata_status": "prompt_inferred_audition_pending",
+      "generation": {
+        "provider": "Google Gemini (user-reported workflow; surface unconfirmed)",
+        "model_id": null,
+        "prompt_id": 8,
+        "prompt_title": "Light wit / quirky character moments",
+        "prompt_version": 1,
+        "prompt_text": "Instrumental only, no vocals, lyrics, humming, or spoken words. Create an original 2:30 (150-second) loop-friendly light cinematic-comedy bed at 100 BPM in G major. Use muted pizzicato strings, soft marimba, rounded upright bass, and delicate brushed taps. The mood is observant, gently mischievous, and charming, never childish or slapstick. Keep the music sparse under Burmese narration; no cartoon boings, whistles, claps, loud percussion, fast lead runs, or abrupt stingers. Maintain steady perceived loudness and let the playful feeling come from rhythm and note choice. [00:00–00:20] Start with a small pizzicato motif, intensity 1/10. [00:20–00:55] Add a soft bass pulse and a few marimba notes, intensity 2/10. [00:55–01:20] Add gentle rhythmic movement, intensity 3/10. [01:20–01:45] Reach a playful but restrained peak, intensity 4/10. [01:45–02:15] Reduce to the original motif, intensity 2/10. [02:15–02:30] Return to the same opening motif and harmonic state, intensity 1/10, without an ending accent so the track can loop.",
+        "prompt_sha256": "25a2f4bbaf0ffe7ae22e86a6caff746c56819b16e5d594430575cd68361029d8",
+        "generated_at_utc": null,
+        "request_id": null,
+        "synthid_status": "unknown"
+      },
+      "music": {
+        "family": "light_wit",
+        "genre_tags": [
+          "light",
+          "witty",
+          "quirky",
+          "playful"
+        ],
+        "mood_tags": [
+          "light",
+          "witty",
+          "quirky",
+          "playful"
+        ],
+        "intensity_min_10": 1,
+        "intensity_max_10": 4,
+        "tempo_bpm": 100,
+        "key": "G major",
+        "instrument_tags": [
+          "muted pizzicato strings",
+          "soft marimba",
+          "rounded upright bass",
+          "delicate brushed taps"
+        ],
+        "vocals": false,
+        "narration_safe_prompted": true,
+        "loop_status": "untested",
+        "transition_crossfade_ms": 1200,
+        "mix_target_lufs": -26.0
+      },
+      "audio": {
+        "duration_seconds": 149.708,
+        "sample_rate_hz": 44100,
+        "channels": 2,
+        "channel_layout": "stereo",
+        "codec": "mp3",
+        "bit_rate_bps": 192327,
+        "integrated_lufs": -12.8,
+        "loudness_range_lu": 8.3,
+        "true_peak_dbtp": 0.3,
+        "measurement": "FFmpeg ebur128=peak=true; local measurement 2026-10-25"
+      },
+      "sha256": "787a28e299eb57d5443a80d6318fa371aa101b1d1009da2fd40f12e101f7c3be",
+      "rights_review": {
+        "status": "pending",
+        "terms_checked_at": null,
+        "commercial_use_verified": false,
+        "attribution_required": null,
+        "attribution_text": null,
+        "content_id_status": "unknown",
+        "territory_or_expiry_limits": null,
+        "evidence_path": null
+      },
+      "editorial_review": {
+        "approved": false,
+        "speech_masking_score_5": null,
+        "loop_seam_score_5": null,
+        "review_notes": "Generated candidate; listen-check narrative fit, speech masking, loop seams, and commercial-use terms."
+      }
+    }
+  ]
+}

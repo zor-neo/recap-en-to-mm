@@ -1,0 +1,22 @@
+{
+  "idempotency_key": "replace-with-the-existing-recap-job-id",
+  "video_path": "../jobs/REPLACE_WITH_JOB_ID/edge_tts_smart_sync/final_edge_tts_smart_sync.mp4",
+  "title": "REVIEW: add an accurate Burmese title",
+  "description": "REVIEW: write a factual description, credits, and any required disclosures.",
+  "tags": [],
+  "category_id": "1",
+  "default_language": "my",
+  "localizations": {},
+  "privacy_status": "private",
+  "publish_at": null,
+  "notify_subscribers": false,
+  "made_for_kids": null,
+  "contains_synthetic_media": null,
+  "rights_reviewed": false,
+  "ai_disclosure_reviewed": false,
+  "thumbnail_path": null,
+  "captions_path": "../jobs/REPLACE_WITH_JOB_ID/edge_tts_smart_sync/SRT_for_upload/final_edge_tts_smart_sync.srt",
+  "caption_language": "my",
+  "caption_name": "Burmese captions",
+  "playlist_id": null
+}

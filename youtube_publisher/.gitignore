@@ -1,0 +1,15 @@
+# Google OAuth client secret and user tokens
+secrets/
+.auth/
+*.token.json
+client_secret*.json
+
+# Local upload/reconciliation state; never commit account-specific records
+.state/
+*.upload-ledger.json
+*.upload-ledger.json.tmp
+
+# Python environments and caches
+.venv*/
+__pycache__/
+*.py[cod]

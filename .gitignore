@@ -1,0 +1,23 @@
+# your own key and settings - never commit
+.env
+config.json
+
+# Local YouTube Publisher OAuth credentials and state - never commit
+youtube_publisher/secrets/
+youtube_publisher/.auth/
+youtube_publisher/.state/
+
+# work folders made by the tool
+jobs/
+logs/
+downloads/
+setup_check.log
+
+# FFmpeg binaries you may put next to RUN.bat
+ffmpeg/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv*/

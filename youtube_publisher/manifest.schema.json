@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/recap-youtube-upload-manifest.schema.json",
+  "title": "Recap YouTube upload manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "idempotency_key",
+    "video_path",
+    "title",
+    "description",
+    "category_id",
+    "privacy_status",
+    "notify_subscribers",
+    "made_for_kids",
+    "contains_synthetic_media",
+    "rights_reviewed",
+    "ai_disclosure_reviewed"
+  ],
+  "properties": {
+    "idempotency_key": {"type": "string", "minLength": 1, "maxLength": 160},
+    "video_path": {"type": "string", "minLength": 1},
+    "title": {"type": "string", "minLength": 1, "maxLength": 100},
+    "description": {"type": "string", "maxLength": 5000},
+    "tags": {"type": "array", "items": {"type": "string"}},
+    "category_id": {"type": "string", "pattern": "^[0-9]+$"},
+    "default_language": {"type": ["string", "null"], "pattern": "^[A-Za-z0-9-]{2,35}$"},
+    "localizations": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["title"],
+        "properties": {
+          "title": {"type": "string", "minLength": 1, "maxLength": 100},
+          "description": {"type": "string", "maxLength": 5000}
+        },
+        "additionalProperties": false
+      }
+    },
+    "privacy_status": {"enum": ["private", "unlisted", "public"]},
+    "publish_at": {"type": ["string", "null"], "format": "date-time"},
+    "notify_subscribers": {"type": "boolean"},
+    "made_for_kids": {"type": ["boolean", "null"]},
+    "contains_synthetic_media": {"type": ["boolean", "null"]},
+    "rights_reviewed": {"type": "boolean"},
+    "ai_disclosure_reviewed": {"type": "boolean"},
+    "thumbnail_path": {"type": ["string", "null"]},
+    "captions_path": {"type": ["string", "null"]},
+    "caption_language": {"type": ["string", "null"], "pattern": "^[A-Za-z0-9-]{2,35}$"},
+    "caption_name": {"type": "string", "maxLength": 150},
+    "playlist_id": {"type": ["string", "null"]}
+  }
+}

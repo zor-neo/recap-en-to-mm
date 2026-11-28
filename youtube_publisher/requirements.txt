@@ -1,0 +1,6 @@
+# Optional dependencies for the separate YouTube publisher only.
+# Install from the repository root with: py -3.12 -m pip install -r youtube_publisher/requirements.txt
+google-api-python-client>=2.0
+google-auth-oauthlib>=1.2
+google-auth-httplib2>=0.2
+mcp[cli]>=2,<3
